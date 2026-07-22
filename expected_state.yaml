@@ -1,0 +1,13 @@
+expected_bgp:
+  core-rtr01:
+    - neighbor: 10.1.1.2
+      remote_as: 65001
+      expected_state: Established
+    - neighbor: 10.1.1.6
+      remote_as: 65002
+      expected_state: Established
+
+  edge-rtr02:
+    - neighbor: 10.2.1.2
+      remote_as: 65003
+      expected_state: Established

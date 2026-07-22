@@ -1,0 +1,12 @@
+devices:
+  - hostname: core-rtr01
+    ip: 10.1.1.1
+    driver: ios
+    username: admin
+    password: "${NETWORK_PASS}"
+
+  - hostname: edge-rtr02
+    ip: 10.2.1.1
+    driver: ios
+    username: admin
+    password: "${NETWORK_PASS}"
